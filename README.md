@@ -221,4 +221,6 @@ contributions of Dr. Iker Irisarri and Dr. Christoph Mayer. Nikita Kulikov and D
 suggested many of the features of the Quartet Pattern Counter.
 Dr. Anestis Gkanogiannis prepared the package for bioconda and set up the tests on GitHub Actions.
 Claude, an AI assistant by Anthropic (via Claude Code), reviewed the code, fixed bugs, implemented
-the skip_proportion option, wrote tests and helped with the documentation.
+the skip_proportion option, wrote tests and helped with the documentation. The main counting algorithm goes back to
+the pre-LLM time.
+
